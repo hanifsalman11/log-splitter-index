@@ -878,5 +878,27 @@
     "gpm": 16,
     "sec": 11.2,
     "date": "2026-11-24"
+  },
+  {
+    "splitter_name": "What  Motor  Hydraulic Pump",
+    "slug": "what-motor-hydraulic-pump-tonnage-cycle-time-calculator",
+    "title": "What  Motor  Hydraulic Pump Tonnage, Cycle Time & Engine HP Calculator (2026)",
+    "description": "Calculate exact hydraulic splitting force (27.8 True Tons @ 3,500 PSI), cycle speed (11.2 sec @ 16.0 GPM), gas engine requirement (8.3 HP / 301cc), and 8.8-gal oil tank for What  Motor  Hydraulic Pump.",
+    "bore": 4.5,
+    "tons": 27.8,
+    "gpm": 16,
+    "sec": 11.2,
+    "date": "2026-12-20"
+  },
+  {
+    "splitter_name": "Champion Log Splitter Parts Nearby",
+    "slug": "champion-log-splitter-parts-nearby-tonnage-cycle-time-calculator",
+    "title": "Champion Log Splitter Parts Nearby Tonnage, Cycle Time & Engine HP Calculator (2026)",
+    "description": "Calculate exact hydraulic splitting force (27.8 True Tons @ 3,500 PSI), cycle speed (11.2 sec @ 16.0 GPM), gas engine requirement (8.3 HP / 301cc), and 8.8-gal oil tank for Champion Log Splitter Parts Nearby.",
+    "bore": 4.5,
+    "tons": 27.8,
+    "gpm": 16,
+    "sec": 11.2,
+    "date": "2026-12-20"
   }
 ]
